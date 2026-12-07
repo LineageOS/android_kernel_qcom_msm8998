@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e7a1d4e3_81761992",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-07T04:22:11Z",
+      "side": 1,
+      "message": "already in sdm845 and msm8953, hits marlin",
+      "revId": "b54a8f63f81c0d7a8f9c35f447aa56a9a7d9cce1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
